@@ -1,0 +1,16 @@
+{
+  "name": "bogoseo",
+  "owner": {
+    "name": "Rion Hwang",
+    "url": "https://github.com/RionHwang0"
+  },
+  "description": "한국어 결재 보고서 작성·리뷰·맞춤법·HWPX 내보내기 스킬",
+  "plugins": [
+    {
+      "name": "bogoseo",
+      "source": "./",
+      "description": "결재 보고서를 개조식으로 쓰고 점검해 한글(HWPX)·Word 파일로 완성하는 스킬 모음",
+      "category": "productivity"
+    }
+  ]
+}

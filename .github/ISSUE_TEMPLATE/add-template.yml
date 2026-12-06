@@ -1,0 +1,23 @@
+name: 보고서 틀 제안
+description: 업종·기관별 보고서 틀을 제안하거나 직접 추가할 때
+title: "템플릿: "
+labels: ["template"]
+body:
+  - type: input
+    id: kind
+    attributes:
+      label: 보고서 종류와 업종
+      placeholder: 예) 금융권 상품 출시 품의서
+    validations:
+      required: true
+  - type: textarea
+    id: sections
+    attributes:
+      label: 들어가야 할 절
+      description: 실제 양식에서 쓰는 절 제목과 순서. 내부 정보는 빼 주세요.
+  - type: checkboxes
+    id: self
+    attributes:
+      label: 직접 기여
+      options:
+        - label: 제가 PR을 올려 보겠습니다

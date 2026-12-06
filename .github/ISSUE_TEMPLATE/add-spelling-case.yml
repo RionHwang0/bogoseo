@@ -1,0 +1,24 @@
+name: 맞춤법 사례 제안
+description: 자주 틀리는 표기나 점검기가 틀린 사례를 알릴 때
+title: "맞춤법: "
+labels: ["spelling"]
+body:
+  - type: textarea
+    id: pairs
+    attributes:
+      label: 틀린 표기 → 바른 표기
+      placeholder: |
+        몇일 → 며칠
+        컨텐츠 → 콘텐츠
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 근거
+      placeholder: 예) 표준국어대사전, 한글 맞춤법 제○항
+  - type: textarea
+    id: context
+    attributes:
+      label: 문맥에 따라 맞을 수 있는 경우
+      description: 다른 낱말 안에 들어가거나 뜻이 다른 경우가 있으면 적어 주세요.

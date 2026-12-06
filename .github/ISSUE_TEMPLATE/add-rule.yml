@@ -1,0 +1,24 @@
+name: 점검 규칙 제안
+description: 보고서 리뷰 점검표에 규칙을 더할 때
+title: "규칙: "
+labels: ["rule"]
+body:
+  - type: textarea
+    id: rule
+    attributes:
+      label: 규칙
+      description: 무엇을 피해야 하고 왜 그런지
+    validations:
+      required: true
+  - type: textarea
+    id: examples
+    attributes:
+      label: 나쁜 예와 좋은 예
+  - type: dropdown
+    id: mechanical
+    attributes:
+      label: 기계로 잡을 수 있나요
+      options:
+        - 예(정규식 등으로 확실히)
+        - 아니요(판단 필요)
+        - 잘 모르겠음

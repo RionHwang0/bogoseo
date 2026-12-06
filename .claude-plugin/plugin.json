@@ -1,0 +1,14 @@
+{
+  "name": "bogoseo",
+  "displayName": "bogoseo 결재 보고서",
+  "version": "0.1.0",
+  "description": "한국 회사·기관의 결재 보고서(기획안, 결과 보고, 품의서, 회의록, 1페이지 보고서)를 개조식으로 쓰고, 점검하고, 한글(HWPX)·Word 파일로 내보내는 스킬 모음",
+  "author": {
+    "name": "Rion Hwang",
+    "url": "https://github.com/RionHwang0"
+  },
+  "homepage": "https://github.com/RionHwang0/bogoseo",
+  "repository": "https://github.com/RionHwang0/bogoseo",
+  "license": "MIT",
+  "keywords": ["korean", "report", "hwpx", "hwp", "docx", "spelling", "agent-skills"]
+}

@@ -1,0 +1,25 @@
+name: 버그
+description: 스크립트가 잘못 동작할 때
+title: "버그: "
+labels: ["bug"]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: 스킬·스크립트
+      placeholder: 예) hwpx-export/scripts/export.py
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: 입력(민감 정보 제외)
+  - type: textarea
+    id: actual
+    attributes:
+      label: 실제 결과와 기대한 결과
+  - type: input
+    id: env
+    attributes:
+      label: 환경
+      placeholder: 예) macOS 15, Python 3.12, python-hwpx 7.1.0
