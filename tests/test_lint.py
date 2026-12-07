@@ -41,6 +41,13 @@ def test_lead_section_check_ignores_document_title():
     assert "R008" not in rules(lead)
 
 
+def test_lead_section_heading_overview_needs_a_conclusion_in_its_body():
+    overview_only = "# 결과\n## 1. 개요\n□ 3회, 72명\n## 2. 만족도\n□ 4.5점\n## 3. 계획\n□ 확대"
+    overview_with_request = "# 결과\n## 1. 개요\n□ 확대 운영 승인 요청\n## 2. 만족도\n□ 4.5점\n## 3. 계획\n□ 확대"
+    assert "R008" in rules(overview_only)
+    assert "R008" not in rules(overview_with_request)
+
+
 def test_cli_json_output(tmp_path):
     report = tmp_path / "r.md"
     report.write_text("□ 문의가 늘었습니다.\n", encoding="utf-8")
